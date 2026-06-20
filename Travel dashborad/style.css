@@ -1,0 +1,267 @@
+*
+{
+    box-sizing: content-box;
+    margin: 0px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.head
+{
+    display:flex;
+    justify-content: space-between;
+
+}
+.right
+{
+    padding:25px;
+    
+}
+.right button
+{
+    width: 70px;
+    height: 30px;
+    background-color: brown;
+    color: aliceblue;
+    border-radius:10px;
+}
+span
+{
+    color:darkred;
+}
+span .font
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+nav li
+{
+    list-style-type: none;
+}
+nav
+{
+    display: flex;
+    gap:20px;
+     padding:25px;
+}
+ nav li a
+ {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+ }
+ nav li a:hover
+ {
+    color: brown;
+    text-decoration:underline;
+ }
+ .hero
+ {
+    height:450px;
+    background-image: url("bacground.jpg");
+    background-size:cover;
+    position: relative;
+    opacity: 0.9;
+ }
+.content
+{
+    position: absolute;
+    margin:100px;
+    font-size:30px;
+}
+span
+{
+    color: brown;
+    font-family:cursive;
+}
+button
+{
+    height: 40PX;
+    background-color: brown;
+    color:aliceblue;
+    border-radius: 10px;
+}
+
+form
+{
+    
+    font-size:18px;
+    padding: 30px;
+    width: 450px;     
+    margin-left:400px;
+    background-color:lightblue;
+}
+form button
+{
+    margin-top: 15px;
+}
+
+.boxes
+{
+    display:flex;
+    justify-content: space-evenly;
+    padding: 40px;
+    
+}
+.box
+{
+
+    width: 270px;
+    height: 150px;
+    
+    border-radius:40px;
+}
+
+.box img
+{
+    margin:45px 20px;
+}
+.text
+{
+    float:right;
+    padding: 7px;
+    margin-top:30px;
+    font-size:20px;
+}
+.cards
+{
+    display: flex;
+    justify-content:space-evenly;
+    border-radius:40px;
+    background-color:whitesmoke;
+
+}
+.card img
+{
+    width: 240px;
+    height: 240px;
+
+    border-radius:20px;
+}
+.card
+{   
+    width: 240px;
+    background-color:beige;
+
+    border-radius: 20px;
+
+}
+.heading h1
+{ 
+    text-align: center;
+font-family: cursive;
+color: brown;
+}
+                       button:hover
+{
+    color: black;
+}
+img
+{
+    width: 60px;
+    height: 60px;
+}
+.icons 
+{
+    display: flex;
+    padding: 20px;
+}
+.cont
+{
+    
+    margin:10px;
+}
+center
+{
+    padding-top:10px;
+}
+.footer
+{
+    display: flex;
+    justify-content: space-between;
+    background-color: brown;
+    
+}
+.cen
+{
+    background-color: brown;
+}
+.links a
+{
+    text-decoration: none;
+    color: black;
+}
+ a:hover
+{
+    text-decoration: underline;
+    color:blue;
+}
+
+@media (max-width:790px)
+{
+    .head{
+        display: block;
+        text-align: center;
+    }
+    nav
+    {
+       padding: 5px;
+       gap: 13px;
+    }
+    nav li a
+    {
+           text-decoration: underline;
+    }
+    .content
+    {
+       font-size:20px;
+       margin:0px 35px;
+       padding-top:130px ;
+       color: beige;
+    }
+    form
+    {
+        margin-left: 0px;
+        padding: 10px;
+        background-color: lightblue;
+    }
+    .boxes
+    {
+        flex-direction: column;
+        text-align: center;
+        
+
+    }
+    .box
+    {
+        margin-left: 50px;
+    }
+
+    .cards
+    {
+        flex-wrap: wrap;
+        gap: 3px;
+    }
+
+      
+
+    .icons
+    {
+        
+        flex-direction: column;
+        
+        
+    }
+    .footer
+    {
+        flex-direction: column;
+        gap: 30px;
+        padding: 25px;
+        
+        
+    }
+
+    .links a
+    {
+        text-decoration: underline;
+    }
+    
+    
+}
