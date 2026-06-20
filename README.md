@@ -24,7 +24,7 @@ Technologies Used
 
 Files Included
 
-- index.html
+- travel.html
 - style.css
 - Images
 - Screenshots
